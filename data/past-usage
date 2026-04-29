@@ -14,7 +14,7 @@ move from 0.5 to 0.55.
 each item in the test database, you can compute a' in a reasonably
 straightforward manner.  Assume you have a threshold of 5%.  Any prediction
 over 5% is a prediction of a flare.  Each prediction under 5% is a prediction
-of no flare.  Then you can enter all items in the following table:
+of no flare.  Then you can enter all items in the following table:												
 
 			flare		no flare
 			predicted	predicted
